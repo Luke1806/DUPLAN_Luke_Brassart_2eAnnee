@@ -3,13 +3,31 @@
     "name": "InputPlayer",
     "maps": [
         {
-            "name": "Shoot",
-            "id": "473d624f-d61b-4cf9-ab94-06448e28975e",
+            "name": "Game",
+            "id": "d171cb67-b52e-465f-a554-1b7983a20e30",
             "actions": [
                 {
-                    "name": "New action",
+                    "name": "Mouvement",
+                    "type": "Value",
+                    "id": "09f82fba-fe35-4000-bf6e-19c560893f9f",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Tir",
                     "type": "Button",
-                    "id": "af148040-f562-4e7f-acb6-50675f946491",
+                    "id": "2bad7c64-7f5e-449a-96a7-4d2585ec2ecf",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Laser",
+                    "type": "Button",
+                    "id": "77d1d6d8-9d55-45bc-addb-addf38231ddb",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -19,51 +37,100 @@
             "bindings": [
                 {
                     "name": "",
-                    "id": "1a49c1ce-628e-4256-8149-28fd7ae2eb9b",
-                    "path": "<Keyboard>/space",
-                    "interactions": "Hold",
-                    "processors": "",
-                    "groups": "",
-                    "action": "New action",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                }
-            ]
-        },
-        {
-            "name": "Forward",
-            "id": "65565fcb-9611-40b9-a6a1-7846242b28bf",
-            "actions": [
-                {
-                    "name": "New action",
-                    "type": "Button",
-                    "id": "e293c5bf-f796-424a-8868-1a71a28d4c22",
-                    "expectedControlType": "",
-                    "processors": "",
+                    "id": "e7a163c3-0fe2-4f22-8634-b1cca631d353",
+                    "path": "<Mouse>/leftButton",
                     "interactions": "",
-                    "initialStateCheck": false
-                }
-            ],
-            "bindings": [
-                {
-                    "name": "",
-                    "id": "8a2b9288-ef2b-4a22-a99c-f200e6fdff69",
-                    "path": "<Keyboard>/z",
-                    "interactions": "Hold",
                     "processors": "",
                     "groups": "",
-                    "action": "New action",
+                    "action": "Tir",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
-                    "id": "2f6ffcf7-b79a-49cd-87e9-04c3af0eb5a1",
-                    "path": "<Gamepad>/leftStick/left",
+                    "id": "d1ab3647-321b-4f45-b903-ff6e11bdd9ee",
+                    "path": "<XInputController>/buttonSouth",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "New action",
+                    "action": "Tir",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d38a977c-88ba-4a36-852d-c705cb32f82c",
+                    "path": "<Keyboard>/e",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Laser",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "2D Vector",
+                    "id": "f82692d7-2e75-4ea3-858a-f188d3b70b62",
+                    "path": "2DVector",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mouvement",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "up",
+                    "id": "f218a187-8829-4c0a-abeb-5531061b3121",
+                    "path": "<Keyboard>/z",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mouvement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "down",
+                    "id": "d35fd24d-1c1c-4045-8b90-6fd9c3ba4225",
+                    "path": "<Keyboard>/s",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mouvement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "left",
+                    "id": "e0ea50f3-8208-4e1d-bd03-584910a82b31",
+                    "path": "<Keyboard>/q",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mouvement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "right",
+                    "id": "8af6e5e0-f393-4617-a10d-eba4866d823b",
+                    "path": "<Keyboard>/d",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mouvement",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "",
+                    "id": "06500db2-25e2-4021-87c4-812c1fd7aa69",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Mouvement",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
